@@ -1,0 +1,173 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #081426;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+header {
+    background: #102440;
+    padding: 25px 20px;
+    text-align: center;
+    border-bottom: 2px solid #d6ad55;
+}
+
+header h1 {
+    color: #e9c46a;
+    font-size: 32px;
+    letter-spacing: 3px;
+}
+
+header p {
+    color: #dce5f0;
+    margin-top: 5px;
+}
+
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+.hero {
+    text-align: center;
+    padding: 45px 20px;
+    background: #142c4c;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.hero h2 {
+    color: #e9c46a;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    margin-bottom: 20px;
+}
+
+button {
+    background: #d6ad55;
+    color: #081426;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 6px;
+}
+
+button:hover {
+    background: #f3d58a;
+}
+
+.menu {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.menu h2,
+.team h2 {
+    color: #e9c46a;
+    margin-bottom: 18px;
+    text-align: center;
+}
+
+#paparan {
+    background: #142c4c;
+    padding: 25px;
+    border-radius: 12px;
+    min-height: 130px;
+    margin-bottom: 30px;
+}
+
+#paparan h2 {
+    color: #e9c46a;
+    margin-bottom: 12px;
+}
+
+.team {
+    background: #142c4c;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.team ol {
+    padding-left: 30px;
+}
+
+.team li {
+    padding: 5px;
+}
+
+footer {
+    background: #102440;
+    text-align: center;
+    padding: 20px;
+    border-top: 2px solid #d6ad55;
+    color: #dce5f0;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 25px;
+    }
+
+    .hero h2 {
+        font-size: 22px;
+    }
+
+    main {
+        width: 94%;
+    }
+
+    button {
+        width: 100%;
+        margin: 5px 0;
+    }
+}
+
+.fasa-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.fasa-card {
+    background: #203d60;
+    padding: 18px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #d6ad55;
+}
+
+.bulan {
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+
+.fasa-card h3 {
+    color: #e9c46a;
+    margin-bottom: 8px;
+}
+
+.fasa-card p {
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    .fasa-grid {
+        grid-template-columns: 1fr;
+    }
+}
